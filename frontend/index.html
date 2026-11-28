@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gestión de Libros</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Aplicativo para Gesttion de Libros - ApiLibros</h1>
+        <h2><center>Johan Dario Solarte Cohorte 46</center></h2>
+
+        <!-- Formulario para crear un nuevo libro -->
+        <section>
+            <h2>Crear libro</h2>
+
+            <form id="form-libro">
+                <input type="text" id="titulo" placeholder="Título" required />
+                <input type="text" id="autor" placeholder="Autor" required />
+                <input type="number" id="paginas" placeholder="Paginas" required />
+
+                <button type="submit">Agregar</button>
+            </form>
+        </section>
+
+        <!-- Listado de libros -->
+        <section>
+            <h2>Lista de libros</h2>
+
+            <ul id="lista-libros"></ul>
+        </section>
+
+        <!-- Consultar un libro por ID -->
+        <section>
+            <h2>Buscar libro por ID</h2>
+
+            <input type="text" id="buscar-id" placeholder="ID del libro" />
+
+            <button id="btn-buscar">Aceptar</button>
+
+            <div id="resultado-busqueda"></div>
+        </section>
+
+        <!-- Buscar por título -->
+        <section>
+            <h2>Buscar libro por título</h2>
+
+            <input type="text" id="buscar-titulo" placeholder="Título" />
+
+            <button id="btn-buscar-titulo">Aceptar</button>
+
+            <ul id="resultado-titulo"></ul>
+        </section>
+
+        <!-- Actualizar libro -->
+        <section>
+            <h2>Actualizar libro</h2>
+
+            <form id="form-actualizar">
+
+                <input
+                    type="text"
+                    id="id-actualizar"
+                    placeholder="ID del libro"
+                    required
+                />
+
+                <input
+                    type="text"
+                    id="nuevo-titulo"
+                    placeholder="Título"
+                    required
+                />
+
+                <input
+                    type="text"
+                    id="nuevo-autor"
+                    placeholder="Autor"
+                    required
+                />
+
+                <!-- Nuevo campo para actualizar páginas -->
+                <input
+                    type="number"
+                    id="nuevo-paginas"
+                    placeholder="Número de páginas"
+                    min="1"
+                    required
+                />
+
+                <button type="submit">Aceptar</button>
+
+            </form>
+
+            <div id="resultado-actualizar"></div>
+        </section>
+
+        <!-- Eliminar libro -->
+        <section>
+            <h2>Eliminar libro</h2>
+
+            <form id="form-eliminar">
+
+                <input
+                    type="text"
+                    id="id-eliminar"
+                    placeholder="ID del libro"
+                    required
+                />
+
+                <button type="submit">Aceptar</button>
+
+            </form>
+
+            <div id="resultado-eliminar"></div>
+        </section>
+
+    </div>
+
+    <script src="app.js" type="module"></script>
+
+</body>
+</html>
+
